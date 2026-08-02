@@ -43,16 +43,19 @@
 <br clear="both">
 
 <div align="center">
-	<a align="center" href="https://info.flagcounter.com/6o55"><img src="https://s01.flagcounter.com/count/6o55/bg_FFFFFF/txt_000000/border_CCCCCC/columns_2/maxflags_10/viewers_0/labels_0/pageviews_1/flags_1/percent_0/" alt="Country Visitor" border="0"></a>
+	<a align="center" href="https://info.flagcounter.com/6o55">
+		<img src="https://s01.flagcounter.com/count/6o55/bg_FFFFFF/txt_000000/border_CCCCCC/columns_2/maxflags_10/viewers_0/labels_0/pageviews_1/flags_1/percent_0/" alt="Country Visitor" border="0">
+	</a>
 </div>
 
 ###
 
 <div>
 	<img src="https://komarev.com/ghpvc/?username=Mocha1530" alt="profile views" align="left" />
-	<h5 align="right">Socials:<img width="5" />
+	<h5 align="right">Socials:
+		<img width="5" />
 		<a href="https://discord.com/users/825730224875372574" target="_blank">
-    <img align="center" alt="discord logo" height="20" src="https://cdn.imgchest.com/files/aa36e3fc14b4.png"  />
+			<img align="center" alt="discord logo" height="20" src="https://cdn.imgchest.com/files/aa36e3fc14b4.png"  />
 		</a>
 	</h5>
 </div>
