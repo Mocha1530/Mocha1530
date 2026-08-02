@@ -38,6 +38,8 @@
 
 <div align="center">
 	<img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=mocha1530&" alt="mocha1530" >
+</div>
+<div align="center">
 	<a align="center" href="https://info.flagcounter.com/6o55"><img src="https://s01.flagcounter.com/count/6o55/bg_FFFFFF/txt_000000/border_CCCCCC/columns_2/maxflags_10/viewers_0/labels_0/pageviews_1/flags_1/percent_0/" alt="Country Visitor" border="0"></a>
 </div>
 
